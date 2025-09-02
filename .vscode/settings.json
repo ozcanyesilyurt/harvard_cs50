@@ -1,0 +1,24 @@
+{
+    "gitdoc.enabled": true,
+    "files.associations": {
+        "string.h": "c",
+        "atomic": "c",
+        "stdlib.h": "c",
+        "system_error": "c",
+        "array": "c",
+        "functional": "c",
+        "tuple": "c",
+        "type_traits": "c",
+        "utility": "c",
+        "stdbool.h": "c"
+    },
+    "python.testing.unittestArgs": [
+        "-v",
+        "-s",
+        "./substitution",
+        "-p",
+        "*_test.py"
+    ],
+    "python.testing.pytestEnabled": false,
+    "python.testing.unittestEnabled": true
+}

@@ -1,0 +1,17 @@
+sort1 uses: Bubble
+
+How do you know?: I have tested the code against reversed50000.txt and sorted50000.txt. For sorted50000,
+it needed an amount of time more than sort2 but less than sort3. Accordingly, since sort1 is outperforming sort3
+but falling behind sort2 for sorted numbers, the Big Omega value for sort1 must be between sort2 and sort3,
+which makes it bubble sort since it has Big Omega of n.
+
+sort2 uses: Merge
+
+How do you know?: I have tested the code against reversed50000.txt and sorted 50000.txt, for both, it had the lowest
+amount of time needed. Accordingly it must be Merge sort, since it has the fastest time for both Big Omega and Big O.
+
+sort3 uses: Selection
+
+How do you know?: I have tested the code against reversed50000.txt , and sorted50000.txt. Accordingly, it had the
+longest time needed for sorted50000, which are sorted numbers. This shows us that sort3 has the biggest and longest
+Big Omega value which must be a value of n squared.

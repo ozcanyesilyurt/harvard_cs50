@@ -1,0 +1,11 @@
+Q1: The users average energy, valence and danceability values are as follows:
+
+Energy: 0.65906
+Valence: 0.484443
+Danceability: 0.71646
+
+Energy and Danceability values are above average and Valence values are almost to slightly below average.
+Accordingly, the user might have an Orange or Yellow aura.
+
+Q2: It is hard to accurately calculate user aura with the given formula. It would be better to use average values
+for other values such as speechines, loudness etc...
